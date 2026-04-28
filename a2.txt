@@ -1,2 +1,6 @@
 hello
+<<<<<<< HEAD
 hii
+=======
+dummm
+>>>>>>> feature-1
