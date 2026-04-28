@@ -1,3 +1,7 @@
 byee byee
 good byee
+<<<<<<< HEAD
 byee byee byee 
+=======
+good good byee
+>>>>>>> feature-2
